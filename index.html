@@ -4,78 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jennifer Li</title>
-  <meta name="claude:search" content="A minimal personal portfolio page for a student software engineer: a name, one line of intro, a flat dated list of internships at Google and Amazon Web Services, and an email. Georgia type in a quiet single column with light and dark themes.">
   <meta name="description" content="Computer Science and Applied Mathematics &amp; Statistics student at Johns Hopkins University.">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: light-dark(#fafaf8, #121312);
-      --fg: light-dark(#1b1b19, #e8e8e3);
-      --muted: light-dark(#76746d, #8f8d85);
-      --accent: light-dark(#2f6f6a, #74c2b9);
-    }
-    * { box-sizing: border-box; margin: 0; }
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font: 17px/1.65 Georgia, "Times New Roman", serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    ::selection { background: var(--accent); color: var(--bg); }
-
-    main {
-      max-width: 38rem;
-      margin: 0 auto;
-      padding: clamp(5rem, 18vh, 10rem) 1.5rem 6rem;
-    }
-    h1 { font-size: 2.25rem; font-weight: 400; line-height: 1.1; letter-spacing: -0.01em; }
-    .intro { color: var(--muted); margin-top: 0.75rem; text-wrap: pretty; }
-
-    ol { list-style: none; padding: 0; margin-top: 4rem; }
-    li { display: grid; grid-template-columns: 9rem 1fr; }
-    li + li { margin-top: 2.5rem; }
-    .meta, .role, .work { color: var(--muted); }
-    .meta { white-space: nowrap; }
-    .meta > *, .role, .work { display: block; }
-    .work { font-style: italic; }
-    .tag {
-      margin-left: 0.5rem; padding: 0.1rem 0.5rem;
-      font: 0.68rem/1 ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-style: normal; vertical-align: 0.12em;
-      border: 1px solid color-mix(in srgb, var(--muted) 40%, transparent); border-radius: 999px;
-    }
-
-    .contact { margin-top: 4rem; }
-    a {
-      color: inherit;
-      text-decoration: underline 1px var(--muted);
-      text-underline-offset: 5px;
-      transition: color .2s, text-decoration-color .2s;
-    }
-    a:hover { color: var(--accent); text-decoration-color: currentColor; }
-    a:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
-
-    @media (max-width: 30rem) {
-      li { grid-template-columns: 1fr; }
-      .meta > * { display: inline; }
-      .meta span::before { content: " · "; }
-      .meta { margin-bottom: 0.25rem; }
-      .tag { margin-left: 0; }
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-      main > * { animation: rise .9s cubic-bezier(.2,.7,.2,1) both; }
-      main > :nth-child(2) { animation-delay: .08s; }
-      main > :nth-child(3) { animation-delay: .16s; }
-      main > :nth-child(4) { animation-delay: .24s; }
-      @keyframes rise { from { opacity: 0; transform: translateY(6px); } }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script>try{sessionStorage.seen?document.documentElement.classList.add("seen"):sessionStorage.seen=1}catch(e){}</script>
 </head>
 <body>
   <main>
     <h1>Jennifer Li</h1>
-    <p class="intro">Junior at Johns&nbsp;Hopkins, studying computer science and applied mathematics &amp;&nbsp;statistics.</p>
+    <p class="intro">Junior at Johns Hopkins&nbsp;University, studying computer science and applied mathematics &amp;&nbsp;statistics.</p>
 
     <ol>
       <li>
@@ -92,7 +28,7 @@
       </li>
     </ol>
 
-    <p class="contact"><a href="mailto:jennifer.yuzhen.li@gmail.com">jennifer.yuzhen.li@gmail.com</a></p>
+    <p class="contact"><a href="tutoring.html">Tutoring</a> · <a href="mailto:jennifer.yuzhen.li@gmail.com">jennifer.yuzhen.li@gmail.com</a></p>
   </main>
 </body>
 </html>
